@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* FIX: Iniba natin ang pangalan para hindi mag-overlap */
+    --color-cyclo-blue-dark: #1e40af;
+    --color-cyclo-blue-light: #556dbd;     
+    --color-cyclo-green: #a3e635;
+    --color-cyclo-green: #f9fff0;  
+    --color-cyclo-dark: #0a0b0f;    
+    
+    --font-inter: "Inter", ui-sans-serif, system-ui;
+    
+    --shadow-cyclo: 0 10px 15px -3px rgba(30, 64, 175, 0.1), 0 4px 6px -4px rgba(30, 64, 175, 0.1);
+  }
+
+  html {
+    font-family: var(--font-inter);
+    /* Note: Siguraduhin na 'white' o 'slate-200' ang default text mo 
+       kung dark mode ang theme ng Cyclo project niyo */
+    background-color: var(--color-cyclo-dark);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    /* Mahalaga ito para sa scroll animations */
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  /* FIX: Nilagyan natin ng fallback at browser check */
+  @supports (animation-timeline: scroll()) {
+    .lg\:animate-hero-lift {
+      animation: lift-up linear both;
+      animation-timeline: scroll(root); /* Tinitingnan ang main scrollbar */
+      animation-range: exit 0% exit 100%; /* Gagawin ang animation habang umaalis ang section */
+    }
+  }
+
+  @keyframes lift-up {
+    from { 
+      transform: translateY(0); 
+      opacity: 1; 
+    }
+    to { 
+      transform: translateY(-150px); 
+      opacity: 0; 
+    }
+  }
+}
