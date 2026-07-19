@@ -9,10 +9,7 @@ import bottlesBg from "./assets/bottles-bg.jpg";
 
 const App = () => {
   return (
-    // Nagdagdag ako ng 'scroll-smooth' sa main div para maganda ang pag-scroll
     <div className="relative min-h-screen w-full font-['Inter'] antialiased selection:bg-[#a3e635] selection:text-slate-900 bg-slate-900 scroll-smooth">
-      
-      {/* --- FIXED GLOBAL BACKGROUND --- */}
       <div className="fixed inset-0 z-0 pointer-events-none">
         <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-30"
@@ -22,11 +19,8 @@ const App = () => {
         <div className="absolute inset-0 bg-gradient-to-b from-transparent via-slate-900/50 to-slate-900"></div>
       </div>
 
-      {/* --- CONTENT LAYER --- */}
       <div className="relative z-10">
         <Navbar />
-
-        {/* Nagdagdag ng scroll-mt (scroll-margin-top) para hindi dikit sa top ang section pag-click */}
         <main className="[&>div]:scroll-mt-20"> 
           <div id="home">
             <Hero />
@@ -47,7 +41,6 @@ const App = () => {
           <div id="members">
             <ContactProfile />
           </div>
-
         </main>
       </div>
     </div>

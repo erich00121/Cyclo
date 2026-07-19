@@ -39,15 +39,10 @@ const Process = () => {
       </div>
 
       <div className="space-y-0 relative">
-        
-        {/* Background Vertical Line */}
         <div className="absolute left-1/2 top-0 bottom-0 w-px bg-white/5 hidden lg:block -translate-x-1/2"></div>
 
         {steps.map((step, i) => (
-          <div 
-            key={i} 
-            className="group relative py-16 md:py-24 border-b border-white/5 last:border-0"
-          >
+          <div key={i} className="group relative py-16 md:py-24 border-b border-white/5 last:border-0">
             <div className={`flex flex-col lg:flex-row items-center gap-8 lg:gap-32 ${i % 2 === 0 ? 'lg:flex-row' : 'lg:flex-row-reverse'}`}>
               
               <div className="flex flex-col items-center lg:w-1/2 space-y-4">
