@@ -17,8 +17,8 @@ const developers = [
 ];
 
 const features = [
-  { id: 1, num: "01.", img: check, ft: "Precision Sensor Logic" },
-  { id: 2, num: "02.",  img: check, ft: "Material Validation" },
+  { id: 1, num: "01", img: check, ft: "Precision Sensor Logic" },
+  { id: 2, num: "02",  img: check, ft: "Material Validation" },
   { id: 3, num: "03",  img: check, ft: "Bottle Intake" },
   { id: 4, num: "04",  img: check, ft: "Real-time Tracking" },
   { id: 5, num: "05",  img: check, ft: "Incentive Ready" },
