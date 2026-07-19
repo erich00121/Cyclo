@@ -6,6 +6,7 @@ import dev2 from "../assets/dev2.jpg";
 import dev3 from "../assets/dev1.jpg";
 import dev4 from "../assets/dev4.jpg";
 import dev5 from "../assets/dev5.jpg";
+import check from "../assets/check.webp"
 
 const developers = [
   { id: 1, name: "Jio", img: dev1, role: "Network Architect" },
@@ -13,6 +14,14 @@ const developers = [
   { id: 3, name: "Rian", img: dev3, role: "Project Leader" },
   { id: 4, name: "Jane", img: dev4, role: "Project Designer" },
   { id: 5, name: "Jewel", img: dev5, role: "Hardware" },
+];
+
+const features = [
+  { id: 1, num: "01.", img: check, ft: "Precision Sensor Logic" },
+  { id: 2, num: "2.",  img: check, ft: "Material Validation" },
+  { id: 3, num: "03",  img: check, ft: "Bottle Intake" },
+  { id: 4, num: "04",  img: check, ft: "Real-time Tracking" },
+  { id: 5, num: "05",  img: check, ft: "Incentive Ready" },
 ];
 
 const Hero = () => {
@@ -107,23 +116,20 @@ const Hero = () => {
             </div>
           </div>
 
-          <div
-            className="relative flex justify-center items-center h-[500px] hidden lg:block md:hidden"
-            onMouseEnter={() => setIsHovered(true)}
-            onMouseLeave={() => setIsHovered(false)}>
+          <div className="relative flex justify-center items-center h-[500px] hidden lg:block md:hidden" onMouseEnter={() => setIsHovered(true)} onMouseLeave={() => setIsHovered(false)}>
             <div
               className={`absolute z-30 flex transition-all duration-1000 cubic-bezier(0.23, 1, 0.32, 1)
                 flex-row bottom-[400px] left-1/2 -translate-x-1/2 mb-12 gap-3
                 lg:flex-row lg:bottom-auto lg:top-1/2 lg:-translate-y-1/2 lg:left-1/2 lg:-translate-x-1/2
                 ${isHovered ? "opacity-100 visible" : "opacity-0 invisible pointer-events-none"}`}>
-                {developers.map((dev, index) => {
-                const total = developers.length;
+                {features.map((feat, index) => {
+                const total = features.length;
                 const mid = (total - 1) / 2;
                 const factor = index - mid;
 
                 return (
                   <div
-                    key={dev.id}
+                    key={feat.id}
                     className="flex flex-col items-center lg:pr-[100px] gap-3 lg:absolute"
                     style={{
                       transform: isHovered
@@ -136,7 +142,7 @@ const Hero = () => {
                     }}>
                     <div className="relative w-12 h-12 md:w-16 md:h-16 lg:w-20 lg:h-20 rounded-full p-[2px] bg-gradient-to-tr from-[#1e40af] to-[#a3e635] shadow-2xl transition-all duration-300">
                       <div className="w-full h-full rounded-full overflow-hidden border-2 border-slate-900 bg-slate-800">
-                        <img src={dev.img} alt={dev.name}
+                        <img src={feat.img} alt={feat.num}
                              className="w-full h-full object-cover transition-all duration-500 group-hover:scale-110"
                              onError={(e) => {
                             e.target.src = `https://ui-avatars.com/api/?name=${dev.name}&background=1e40af&color=fff`;}}/>
@@ -144,10 +150,10 @@ const Hero = () => {
                     </div>
                     <div className="flex flex-col items-center text-center">
                       <h4 className="text-white font-bold text-[10px] md:text-xs lg:text-sm tracking-tighter uppercase whitespace-nowrap">
-                        {dev.name}
+                        {feat.num}
                       </h4>
                       <p className="text-[#a3e635] text-[8px] md:text-[9px] lg:text-[10px] font-medium tracking-[0.2em] uppercase mt-1 opacity-90">
-                        {dev.role}
+                        {feat.ft}
                       </p>
                     </div>
                   </div>
