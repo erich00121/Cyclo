@@ -82,7 +82,7 @@ const Hero = () => {
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
               <a href="#process" className="w-full sm:w-auto">
                 <button className="w-full px-10 py-4 bg-[#a3e635] text-slate-900 text-sm font-bold rounded-full shadow-xl hover:scale-105 transition-all duration-300">
-                  Get Started
+                  Learn
                 </button>
               </a>
 
