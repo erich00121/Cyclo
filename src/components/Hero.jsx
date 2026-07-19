@@ -145,7 +145,7 @@ const Hero = () => {
                         <img src={feat.img} alt={feat.num}
                              className="w-full h-full object-cover transition-all duration-500 group-hover:scale-110"
                              onError={(e) => {
-                            e.target.src = `https://ui-avatars.com/api/?name=${dev.name}&background=1e40af&color=fff`;}}/>
+                            e.target.src = `https://ui-avatars.com/api/?name=${feat.num}&background=1e40af&color=fff`;}}/>
                       </div>
                     </div>
                     <div className="flex flex-col items-center text-center">
